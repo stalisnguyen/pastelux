@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T22:43:13.483Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
+      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom",
+      "source": "Dezeen",
+      "published": "Thu, 26 Nov 2026 19:00:00 +0000",
+      "summary": "Dezeen Showroom features five products from Spanish brand Marset, including the Gambosa table lamp designed by Mathias Hahn and a ceiling fixture resembling a block of ice.",
+      "viTitle": "Marset giới thiệu năm mẫu đèn trên Dezeen Showroom",
+      "viSummary": "Dezeen Showroom giới thiệu năm sản phẩm của hãng Marset (Tây Ban Nha), gồm đèn bàn Gambosa do Mathias Hahn thiết kế và một đèn trần có hình dáng như khối băng.",
+      "topics": [
+        "product"
+      ]
+    },
+    {
+      "title": "Recolight and the SLL to jointly run Circular Lighting Live from 2027",
+      "url": "https://www.a1lightingmagazine.com/show-news/recolight-and-the-sll-to-jointly-run-circular-lighting-live-from-2027",
+      "source": "A1 Lighting",
+      "published": "Thu, 26 Nov 2026 12:12:37 +0000",
+      "summary": "Recolight and the SLL will co-run the Circular Lighting Live event from 2027, pooling resources to advance circular-economy practices in lighting, including recycling and end-of-life luminaire management.",
+      "viTitle": "Recolight và SLL sẽ cùng tổ chức Circular Lighting Live từ năm 2027",
+      "viSummary": "Recolight và SLL sẽ cùng tổ chức sự kiện Circular Lighting Live từ năm 2027, kết hợp nguồn lực để thúc đẩy kinh tế tuần hoàn trong ngành chiếu sáng, từ tái chế đến quản lý vòng đời bộ đèn.",
+      "topics": [
+        "sustainability",
+        "standards"
+      ]
+    },
+    {
+      "title": "What Is The Proposed U500 Metric For Outdoor Lighting?",
+      "url": "https://www.lightnowblog.com/2026/11/what-is-the-proposed-u500-metric-for-outdoor-lighting",
+      "source": "LightNOW",
+      "published": "Tue, 24 Nov 2026 06:24:35 +0000",
+      "summary": "The Czech Lighting Society has proposed U500, a spectral metric quantifying the percentage of an outdoor luminaire's radiant output below 500nm, aiming to replace CCT as a proxy for blue-light content in specification and dark-sky compliance.",
+      "viTitle": "U500 là gì: chỉ số quang phổ mới cho chiếu sáng ngoài trời?",
+      "viSummary": "Czech Lighting Society đề xuất chỉ số U500, đo tỷ lệ phần trăm năng lượng bức xạ nhìn thấy dưới bước sóng 500nm (vùng xanh lam/tím) của nguồn sáng ngoài trời. Mục tiêu là thay thế CCT làm chỉ báo ánh sáng xanh khi thiết kế và xét tuân thủ bầu trời tối.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    },
+    {
+      "title": "Product Monday: USAI Connect LV+ Low Voltage Downlights",
+      "url": "https://www.lightnowblog.com/2026/11/product-monday-usai-connect-lv-low-voltage-downlights",
+      "source": "LightNOW",
+      "published": "Mon, 16 Nov 2026 06:29:38 +0000",
+      "summary": "USAI's new Connect LV+ system centralises power conversion away from individual downlights into a low-voltage architecture, aiming to cut installation labour, above-ceiling congestion and servicing time, with claimed 15–33% savings across fixtures and labour.",
+      "viTitle": "USAI Connect LV+: bộ đèn âm trần hạ thế, tập trung nguồn",
+      "viSummary": "USAI Lighting ra mắt hệ Connect LV+, chuyển khối chuyển đổi nguồn ra khỏi từng bộ đèn âm trần, dùng kiến trúc hạ thế để giảm công lắp đặt, giảm chen chúc trên trần giả và dễ bảo trì hơn. Hãng công bố tiết kiệm 15–33% chi phí đèn và nhân công.",
+      "topics": [
+        "product",
+        "optics"
+      ]
+    }
+  ],
+  "termOfDay": "scene",
+  "projectOfDay": "inverse-square-and-beams"
+}
