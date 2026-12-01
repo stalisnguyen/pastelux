@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:34:36.027Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
+      "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi",
+      "source": "Dezeen",
+      "published": "Mon, 30 Nov 2026 21:00:00 +0000",
+      "summary": "Signify's Sameer Sodhi discusses dynamic facade and landmark lighting, noting buildings need distinct day and night identities and that lighting can turn architecture into an active backdrop for events rather than a static object.",
+      "viTitle": "“Một công trình được chiếu sáng tốt có thể trở thành điểm hẹn, phông nền, điểm đến hay biểu tượng” - Sameer Sodhi (Signify)",
+      "viSummary": "Sameer Sodhi của Signify bàn về chiếu sáng mặt dựng và landmark, nhấn mạnh công trình cần hai bản sắc riêng biệt ban ngày và ban đêm, đèn giúp kiến trúc chủ động tham gia sự kiện thay vì chỉ tồn tại thụ động.",
+      "topics": [
+        "facade",
+        "practice"
+      ]
+    },
+    {
+      "title": "Product Monday: ColorBox Spectral Analysis &#038; Design Tools",
+      "url": "https://www.lightnowblog.com/2026/11/product-monday-colorbox-spectral-analysis-design-tools",
+      "source": "LightNOW",
+      "published": "Mon, 30 Nov 2026 06:54:28 +0000",
+      "summary": "DResearch Lab's new macOS software ColorBox consolidates spectral measurement instruments into one workflow, supporting SSI, TLCI, TM-30 and flicker analysis alongside fixture control for specifiers and lighting evaluators.",
+      "viTitle": "Product Monday: ColorBox - công cụ phân tích quang phổ và thiết kế",
+      "viSummary": "Phần mềm ColorBox của DResearch Lab trên macOS gom nhiều thiết bị đo quang phổ vào một quy trình, hỗ trợ đo SSI, TLCI, TM-30 và flicker, kèm điều khiển đèn tương thích, dành cho các nhà thiết kế chiếu sáng và kỹ thuật viên đánh giá thiết bị.",
+      "topics": [
+        "product",
+        "standards"
+      ]
+    },
+    {
+      "title": "What Cognitive Cities Mean for Smart Streetlights",
+      "url": "https://www.lightnowblog.com/2026/11/what-cognitive-cities-mean-for-smart-streetlights",
+      "source": "LightNOW",
+      "published": "Thu, 26 Nov 2026 06:44:15 +0000",
+      "summary": "Smart streetlight networks are evolving from simple connectivity toward 'cognitive city' systems that use data to anticipate and automate urban decisions, shifting the competitive focus from luminaire connectivity to integrated decision-making infrastructure.",
+      "viTitle": "Cognitive City nghĩa là gì đối với đèn đường thông minh",
+      "viSummary": "Hệ thống đèn đường thông minh đang chuyển từ việc chỉ kết nối bộ đèn sang mô hình 'cognitive city' - dùng dữ liệu để dự đoán và tự động hóa quyết định đô thị. Trọng tâm cạnh tranh chuyển từ kết nối thiết bị sang hạ tầng ra quyết định tích hợp.",
+      "topics": [
+        "controls",
+        "practice"
+      ]
+    },
+    {
+      "title": "Glamox provides one of Norway’s most sustainable university buildings with connected lighting",
+      "url": "https://www.a1lightingmagazine.com/led-lighting/glamox-provides-one-of-norways-most-sustainable-university-buildings-with-connected-lighting",
+      "source": "A1 Lighting",
+      "published": "Wed, 18 Nov 2026 10:36:59 +0000",
+      "summary": "Glamox installed connected LED lighting with zoned control at the Professor Mørch's House building in Trondheim, part of a sustainability-focused university campus, enabling tailored lighting by zone for energy efficiency.",
+      "viTitle": "Glamox trang bị lighting kết nối cho một trong những tòa nhà đại học bền vững nhất Na Uy",
+      "viSummary": "Glamox lắp đặt hệ LED kết nối có phân vùng điều khiển cho tòa nhà Professor Mørch's House tại Trondheim, thuộc campus đại học chú trọng bền vững. Hệ thống cho phép tùy chỉnh ánh sáng theo từng khu vực nhằm tối ưu hiệu quả năng lượng.",
+      "topics": [
+        "controls",
+        "sustainability",
+        "product"
+      ]
+    }
+  ],
+  "termOfDay": "sparkle",
+  "projectOfDay": "luminaire-types"
+}
