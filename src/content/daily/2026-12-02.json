@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T14:21:45.869Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Recolight and the SLL to jointly run Circular Lighting Live from 2027",
+      "url": "https://www.a1lightingmagazine.com/show-news/recolight-and-the-sll-to-jointly-run-circular-lighting-live-from-2027",
+      "source": "A1 Lighting",
+      "published": "Thu, 26 Nov 2026 12:12:37 +0000",
+      "summary": "Recolight and the SLL will co-run Circular Lighting Live from 2027, combining their networks to push circular-economy practices such as reuse and recycling further into mainstream lighting specification.",
+      "viTitle": "Recolight và SLL sẽ đồng tổ chức Circular Lighting Live từ năm 2027",
+      "viSummary": "Recolight và Society of Light and Lighting (SLL) sẽ hợp tác tổ chức sự kiện Circular Lighting Live từ năm 2027, nhằm thúc đẩy các thực hành kinh tế tuần hoàn như tái sử dụng và tái chế trong ngành chiếu sáng.",
+      "topics": [
+        "sustainability",
+        "practice"
+      ]
+    },
+    {
+      "title": "DALI Alliance surpasses 500 members and 8,000 certified products",
+      "url": "https://www.a1lightingmagazine.com/company-news/dali-alliance-surpasses-500-members-and-8000-certified-products",
+      "source": "A1 Lighting",
+      "published": "Wed, 25 Nov 2026 09:16:56 +0000",
+      "summary": "DALI Alliance now counts over 500 member companies and 8,000 certified products, giving specifiers a wider pool of interoperable DALI-2 and D4i controls hardware to choose from.",
+      "viTitle": "DALI Alliance vượt mốc 500 thành viên và 8.000 sản phẩm được chứng nhận",
+      "viSummary": "DALI Alliance hiện có hơn 500 thành viên và hơn 8.000 sản phẩm được chứng nhận, mở rộng lựa chọn thiết bị DALI-2 và D4i tương thích cho các đơn vị thiết kế hệ thống điều khiển.",
+      "topics": [
+        "controls",
+        "standards"
+      ]
+    },
+    {
+      "title": "LiGHT 26 records 12 percent visitor growth as 7,564 lighting professionals attend Business Design Centre show",
+      "url": "https://www.a1lightingmagazine.com/company-news/light-26-records-12-percent-visitor-growth",
+      "source": "A1 Lighting",
+      "published": "Mon, 23 Nov 2026 14:04:02 +0000",
+      "summary": "LiGHT 26 at London's Business Design Centre drew 7,564 attendees, a 12% rise, in its first edition run by Messe Frankfurt UK, reflecting continued growth in the professional lighting trade show circuit.",
+      "viTitle": "LiGHT 26 ghi nhận lượng khách tăng 12%, đạt 7.564 chuyên gia chiếu sáng tham dự",
+      "viSummary": "Triển lãm LiGHT 26 tại Business Design Centre, London thu hút 7.564 khách tham dự, tăng 12%, đánh dấu lần đầu tổ chức dưới sự điều hành của Messe Frankfurt UK.",
+      "topics": [
+        "practice"
+      ]
+    },
+    {
+      "title": "What Is The Proposed Tetra Lighting Metric?",
+      "url": "https://www.lightnowblog.com/2026/11/what-is-the-proposed-tetra-lighting-metric",
+      "source": "LightNOW",
+      "published": "Mon, 23 Nov 2026 06:13:31 +0000",
+      "summary": "IES draft TM-Tetra-202x proposes a three-dimensional illuminance metric to quantify vertical light on curved or multi-directional surfaces like faces, addressing the limits of standard flat vertical illuminance measurements in specification and design calculations.",
+      "viTitle": "Chỉ số chiếu sáng Tetra được đề xuất là gì?",
+      "viSummary": "IES đang soạn thảo tiêu chuẩn TM-Tetra-202x, đưa ra chỉ số độ rọi ba chiều để đo ánh sáng thẳng đứng trên các bề mặt cong, đa hướng như khuôn mặt người, khắc phục hạn chế của độ rọi đứng phẳng truyền thống khi tính toán thiết kế.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "step-light",
+  "projectOfDay": "photometric-quantities"
+}
