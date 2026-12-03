@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T18:41:46.819Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "What Is The Proposed Daylight-Referenced Efficiency Metric?",
+      "url": "https://www.lightnowblog.com/2026/12/what-is-the-proposed-daylight-referenced-efficiency-metric",
+      "source": "LightNOW",
+      "published": "Thu, 03 Dec 2026 06:20:08 +0000",
+      "summary": "A new arXiv paper proposes Daylight-Referenced Efficiency (DRE), a metric quantifying how efficiently a light source reproduces daylight-like spectral output; not yet a recognised standard, it could inform future evaluation of circadian-oriented lighting.",
+      "viTitle": "Chỉ số Daylight-Referenced Efficiency được đề xuất là gì?",
+      "viSummary": "Một nghiên cứu mới đăng trên arXiv đề xuất chỉ số Daylight-Referenced Efficiency (DRE) để đo hiệu quả của nguồn sáng khi tái tạo phổ ánh sáng ban ngày. Chỉ số này chưa thành tiêu chuẩn nhưng có thể ảnh hưởng cách đánh giá đèn theo hướng circadian sau này.",
+      "topics": [
+        "research",
+        "standards",
+        "circadian"
+      ]
+    },
+    {
+      "title": "“Designers need to take care where they get inspiration from,” says Jaume Ramírez",
+      "url": "https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset",
+      "source": "Dezeen",
+      "published": "Wed, 02 Dec 2026 21:00:00 +0000",
+      "summary": "Marset's Fragile pendant collection by designer Jaume Ramírez has been expanded into a full range including new chandelier versions, discussed at a New York talk focused on design inspiration rather than technical specification.",
+      "viTitle": "\"Nhà thiết kế cần thận trọng khi lấy cảm hứng,\" Jaume Ramírez chia sẻ",
+      "viSummary": "Nhà thiết kế Jaume Ramírez giới thiệu bộ sưu tập đèn Fragile của Marset, nay mở rộng thêm phiên bản đèn thả và đèn chùm, trong một buổi trò chuyện tại New York bàn về cảm hứng thiết kế hơn là thông số kỹ thuật.",
+      "topics": [
+        "product"
+      ]
+    },
+    {
+      "title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
+      "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi",
+      "source": "Dezeen",
+      "published": "Mon, 30 Nov 2026 21:00:00 +0000",
+      "summary": "Signify executive argues landmark facade lighting should actively shape a building's night-time identity for events and branding, distinct from its daytime character; an opinion piece with no technical specification content.",
+      "viTitle": "Sameer Sodhi (Signify): “Công trình được chiếu sáng tốt có thể thành điểm hẹn, phông nền, điểm đến hay biểu tượng”",
+      "viSummary": "Lãnh đạo mảng Entertainment và Color Kinetics của Signify cho rằng chiếu sáng mặt dựng công trình landmark nên chủ động tạo bản sắc riêng vào ban đêm, khác với ban ngày, để phục vụ sự kiện và thương hiệu. Bài viết thiên về quan điểm, không có nội dung kỹ thuật cụ thể.",
+      "topics": [
+        "facade",
+        "practice"
+      ]
+    },
+    {
+      "title": "What Is The Proposed U500 Metric For Outdoor Lighting?",
+      "url": "https://www.lightnowblog.com/2026/11/what-is-the-proposed-u500-metric-for-outdoor-lighting",
+      "source": "LightNOW",
+      "published": "Tue, 24 Nov 2026 06:24:35 +0000",
+      "summary": "U500 is a proposed spectral metric, developed by the Czech Lighting Society, that quantifies the percentage of a source's visible radiant energy below roughly 500nm, offering a direct measure of blue-light content for outdoor lighting specification instead of using CCT as a proxy.",
+      "viTitle": "U500 - chỉ số quang phổ mới được đề xuất cho chiếu sáng ngoài trời là gì?",
+      "viSummary": "U500 là chỉ số quang phổ do Czech Lighting Society đề xuất, đo tỷ lệ phần trăm năng lượng bức xạ khả kiến của nguồn sáng ở bước sóng dưới khoảng 500nm (vùng xanh lam/tím). Mục tiêu là đánh giá trực tiếp hàm lượng ánh sáng xanh thay vì dùng CCT làm chỉ số gián tiếp.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "surge-protection",
+  "projectOfDay": "circadian-design"
+}
