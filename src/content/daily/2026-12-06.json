@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T22:59:44.650Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Robe arrives at Her Majesty’s Theatre in Adelaide",
+      "url": "https://www.a1lightingmagazine.com/latest-news/robe-arrives-at-her-majestys-theatre-in-adelaide",
+      "source": "A1 Lighting",
+      "published": "Thu, 03 Dec 2026 10:56:58 +0000",
+      "summary": "Her Majesty's Theatre in Adelaide has installed 80 Robe moving lights and LED fixtures as part of a stage lighting system upgrade, a theatrical rather than architectural lighting application.",
+      "viTitle": "Robe trang bị hệ thống chiếu sáng cho Her Majesty's Theatre tại Adelaide",
+      "viSummary": "Her Majesty's Theatre ở Adelaide vừa nâng cấp hệ thống chiếu sáng sân khấu với 80 đèn moving light và fixture LED của Robe. Đây là ứng dụng chiếu sáng sân khấu, không thuộc phạm vi chiếu sáng kiến trúc.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
+      "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi",
+      "source": "Dezeen",
+      "published": "Mon, 30 Nov 2026 21:00:00 +0000",
+      "summary": "Signify executive argues landmark lighting should give buildings a distinct nighttime identity, turning facades into event backdrops rather than static illumination. The piece is opinion/marketing commentary with no technical specification detail.",
+      "viTitle": "Sameer Sodhi (Signify): “Một công trình được chiếu sáng tốt có thể trở thành điểm hẹn, phông nền, điểm đến hay biểu tượng”",
+      "viSummary": "Lãnh đạo Signify cho rằng chiếu sáng kiến trúc nên tạo bản sắc riêng cho công trình vào ban đêm, biến mặt dựng thành phông nền cho sự kiện thay vì chỉ chiếu sáng đơn thuần. Bài viết mang tính quan điểm, không có nội dung kỹ thuật cụ thể.",
+      "topics": [
+        "facade",
+        "practice"
+      ]
+    },
+    {
+      "title": "Product Monday: ColorBox Spectral Analysis &#038; Design Tools",
+      "url": "https://www.lightnowblog.com/2026/11/product-monday-colorbox-spectral-analysis-design-tools",
+      "source": "LightNOW",
+      "published": "Mon, 30 Nov 2026 06:54:28 +0000",
+      "summary": "DResearch Lab's new macOS tool ColorBox consolidates multiple spectrometers into one workflow for SSI, TLCI, TM-30 and flicker measurement, plus fixture control, aimed at specifiers and lighting evaluators assessing colour quality and flicker performance.",
+      "viTitle": "Product Monday: ColorBox - công cụ phân tích quang phổ và thiết kế",
+      "viSummary": "Phần mềm ColorBox mới của DResearch Lab chạy trên macOS, gom nhiều thiết bị đo quang phổ vào một quy trình để đo SSI, TLCI, TM-30 và flicker, kèm điều khiển bộ đèn tương thích, phục vụ việc đánh giá chất lượng màu sắc và nhấp nháy ánh sáng.",
+      "topics": [
+        "product",
+        "optics"
+      ]
+    },
+    {
+      "title": "What Cognitive Cities Mean for Smart Streetlights",
+      "url": "https://www.lightnowblog.com/2026/11/what-cognitive-cities-mean-for-smart-streetlights",
+      "source": "LightNOW",
+      "published": "Thu, 26 Nov 2026 06:44:15 +0000",
+      "summary": "Smart street lighting is moving beyond simple connectivity toward 'cognitive cities' that use networked luminaires and data to anticipate and automate urban decisions, shifting the competitive focus from hardware connection to decision-making systems.",
+      "viTitle": "Thành phố nhận thức (cognitive city) có ý nghĩa gì với đèn đường thông minh",
+      "viSummary": "Đèn đường thông minh đang tiến xa hơn việc kết nối đơn thuần, hướng tới mô hình 'thành phố nhận thức' - nơi hệ thống đèn và dữ liệu đô thị được dùng để dự đoán và tự động hóa quyết định, thay vì chỉ kết nối bộ đèn với nhau.",
+      "topics": [
+        "controls",
+        "practice"
+      ]
+    }
+  ],
+  "termOfDay": "throw-distance",
+  "projectOfDay": "control-protocols"
+}
