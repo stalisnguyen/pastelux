@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:34:56.691Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Washington DC City Council Passes Fluorescent Lamp Ban",
+      "url": "https://www.lightnowblog.com/2026/12/washington-dc-city-council-passes-fluorescent-lamp-ban",
+      "source": "LightNOW",
+      "published": "Mon, 07 Dec 2026 06:58:43 +0000",
+      "summary": "Washington DC's Council passed the Shine Safely Act, phasing out sales of mercury-containing compact and linear fluorescent lamps in two stages, joining ten US states with similar restrictions—relevant to retrofit and replacement specification.",
+      "viTitle": "Hội đồng thành phố Washington DC thông qua lệnh cấm đèn huỳnh quang",
+      "viSummary": "Washington DC thông qua đạo luật Shine Safely, loại bỏ dần việc bán đèn huỳnh quang compact và ống chứa thủy ngân theo hai giai đoạn, cùng xu hướng với 10 bang khác của Mỹ—ảnh hưởng đến việc chọn giải pháp thay thế khi cải tạo.",
+      "topics": [
+        "standards",
+        "sustainability"
+      ]
+    },
+    {
+      "title": "What Is The Proposed Daylight-Referenced Efficiency Metric?",
+      "url": "https://www.lightnowblog.com/2026/12/what-is-the-proposed-daylight-referenced-efficiency-metric",
+      "source": "LightNOW",
+      "published": "Thu, 03 Dec 2026 06:20:08 +0000",
+      "summary": "Researcher Peter Veto has proposed Daylight-Referenced Efficiency (DRE), an arXiv paper metric measuring how efficiently a light source replicates daylight's radiant output; it is not yet a formal standard.",
+      "viTitle": "Chỉ số hiệu suất tham chiếu ánh sáng ngày (DRE) được đề xuất là gì?",
+      "viSummary": "Nhà nghiên cứu Peter Veto đề xuất chỉ số Daylight-Referenced Efficiency (DRE) trong một bài báo đăng trên arXiv, đo mức độ hiệu quả của nguồn sáng khi tái tạo bức xạ giống ánh sáng ban ngày. Chỉ số này chưa phải tiêu chuẩn chính thức và chưa được kiểm chứng rộng rãi.",
+      "topics": [
+        "research",
+        "standards"
+      ]
+    },
+    {
+      "title": "“Designers need to take care where they get inspiration from,” says Jaume Ramírez",
+      "url": "https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset",
+      "source": "Dezeen",
+      "published": "Wed, 02 Dec 2026 21:00:00 +0000",
+      "summary": "Designer Jaume Ramírez discussed his Fragile collection for Marset, now expanded with pendant and chandelier versions, emphasising storytelling and experimentation in product development rather than technical specification detail.",
+      "viTitle": "\"Nhà thiết kế cần thận trọng với nguồn cảm hứng,\" Jaume Ramírez chia sẻ",
+      "viSummary": "Nhà thiết kế Jaume Ramírez nói về bộ sưu tập Fragile cho Marset, nay đã mở rộng thêm phiên bản đèn thả và đèn chùm, nhấn mạnh yếu tố kể chuyện và thử nghiệm trong thiết kế hơn là thông số kỹ thuật.",
+      "topics": [
+        "product"
+      ]
+    },
+    {
+      "title": "What Is The Proposed U500 Metric For Outdoor Lighting?",
+      "url": "https://www.lightnowblog.com/2026/11/what-is-the-proposed-u500-metric-for-outdoor-lighting",
+      "source": "LightNOW",
+      "published": "Tue, 24 Nov 2026 06:24:35 +0000",
+      "summary": "U500 is a proposed spectral metric quantifying the share of a source's output below about 500nm (blue/violet), offering a more direct alternative to CCT for specifying outdoor lighting's short-wavelength content, under discussion via the Czech Lighting Society.",
+      "viTitle": "Chỉ số U500 cho chiếu sáng ngoại thất là gì?",
+      "viSummary": "U500 là chỉ số quang phổ đề xuất, đo tỷ lệ năng lượng bức xạ dưới khoảng 500nm (vùng xanh lam/tím) trong quang phổ nguồn sáng, nhằm thay thế CCT khi cần kiểm soát trực tiếp thành phần bước sóng ngắn trong chiếu sáng ngoại thất. Đề xuất đang được Czech Lighting Society thảo luận.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "track-light",
+  "projectOfDay": "design-stages"
+}
