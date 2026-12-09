@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T02:24:26.805Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Neil Parslow wins international lighting award for Foxholes",
+      "url": "https://www.a1lightingmagazine.com/awards/neil-parslow-wins-international-lighting-award-for-foxholes",
+      "source": "A1 Lighting",
+      "published": "Tue, 08 Dec 2026 13:49:57 +0000",
+      "summary": "Neil Parslow won a 2026 LIT Lighting Design Award for landscape lighting at a UK care home, using low-output fixtures to reveal tree bark texture and branch structure for residents viewing gardens after dark.",
+      "viTitle": "Neil Parslow giành giải thưởng chiếu sáng quốc tế cho dự án Foxholes",
+      "viSummary": "Neil Parslow đoạt giải LIT Lighting Design Award 2026 hạng mục chiếu sáng cảnh quan cho dự án nhà dưỡng lão tại Anh, dùng đèn công suất thấp để làm nổi vân vỏ cây và hình dáng cành, phục vụ tầm nhìn ra vườn ban đêm cho người cao tuổi.",
+      "topics": [
+        "awards",
+        "practice"
+      ]
+    },
+    {
+      "title": "Equation Lighting marks 40 years of independent architectural lighting design consultancy",
+      "url": "https://www.a1lightingmagazine.com/company-news/equation-lighting-marks-40-years",
+      "source": "A1 Lighting",
+      "published": "Fri, 04 Dec 2026 13:10:15 +0000",
+      "summary": "Equation Lighting, founded in 1986, marks 40 years as an independent architectural lighting design consultancy in 2026.",
+      "viTitle": "Equation Lighting kỷ niệm 40 năm hoạt động tư vấn thiết kế chiếu sáng kiến trúc độc lập",
+      "viSummary": "Equation Lighting, thành lập năm 1986, đánh dấu mốc 40 năm hoạt động với tư cách công ty tư vấn thiết kế chiếu sáng kiến trúc độc lập vào năm 2026.",
+      "topics": [
+        "practice"
+      ]
+    },
+    {
+      "title": "Product Monday: ColorBox Spectral Analysis &#038; Design Tools",
+      "url": "https://www.lightnowblog.com/2026/11/product-monday-colorbox-spectral-analysis-design-tools",
+      "source": "LightNOW",
+      "published": "Mon, 30 Nov 2026 06:54:28 +0000",
+      "summary": "ColorBox is new macOS software that consolidates data from multiple spectrometer manufacturers into one workflow for SSI, TLCI, TM-30 and flicker measurements, plus compatible fixture control, aimed at specifiers and lighting evaluators.",
+      "viTitle": "Product Monday: Công cụ phân tích quang phổ và thiết kế ColorBox",
+      "viSummary": "ColorBox là phần mềm phân tích chiếu sáng mới cho macOS, gộp dữ liệu từ các thiết bị đo quang phổ của nhiều hãng vào một quy trình duy nhất để tính SSI, TLCI, TM-30 và flicker, kèm khả năng điều khiển đèn tương thích, phục vụ nhà thiết kế và người đánh giá thiết bị.",
+      "topics": [
+        "product",
+        "research"
+      ]
+    },
+    {
+      "title": "DALI Alliance surpasses 500 members and 8,000 certified products",
+      "url": "https://www.a1lightingmagazine.com/company-news/dali-alliance-surpasses-500-members-and-8000-certified-products",
+      "source": "A1 Lighting",
+      "published": "Wed, 25 Nov 2026 09:16:56 +0000",
+      "summary": "The DALI Alliance now counts over 500 member companies and more than 8,000 certified products, expanding the pool of interoperable DALI-2 drivers, sensors and controllers available for specification.",
+      "viTitle": "DALI Alliance vượt mốc 500 thành viên và 8.000 sản phẩm được chứng nhận",
+      "viSummary": "DALI Alliance hiện có hơn 500 công ty thành viên và hơn 8.000 sản phẩm đạt chứng nhận, giúp tăng số lượng driver, cảm biến và bộ điều khiển DALI-2 tương thích lẫn nhau để lựa chọn khi thiết kế hệ thống.",
+      "topics": [
+        "controls",
+        "standards"
+      ]
+    }
+  ],
+  "termOfDay": "trimless",
+  "projectOfDay": "glare-and-ugr"
+}
