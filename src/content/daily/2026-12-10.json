@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:41:31.060Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "LMPG Founder François-Xavier Souvay Returns as Chief Executive Officer",
+      "url": "https://www.arc-magazine.com/lmpg-founder-francois-xavier-souvay-returns-as-chief-executive-officer",
+      "source": "arc",
+      "published": "Wed, 09 Dec 2026 15:21:42 +0000",
+      "summary": "LMPG, a North American specification-grade LED lighting manufacturer, reinstates founder François-Xavier Souvay as CEO, a leadership change relevant to designers who specify its products on commercial projects.",
+      "viTitle": "François-Xavier Souvay, nhà sáng lập LMPG, trở lại giữ chức CEO",
+      "viSummary": "LMPG, hãng sản xuất đèn LED chuyên dụng cho công trình tại Bắc Mỹ, bổ nhiệm lại nhà sáng lập François-Xavier Souvay vào vị trí CEO, đánh dấu thay đổi lãnh đạo tại một nhà cung cấp quen thuộc trong các dự án specification.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "Rako opens new Clerkenwell showroom",
+      "url": "https://www.a1lightingmagazine.com/company-news/rako-opens-new-clerkenwell-showroom",
+      "source": "A1 Lighting",
+      "published": "Fri, 04 Dec 2026 13:13:43 +0000",
+      "summary": "Rako Controls has opened a demonstration showroom in Clerkenwell, London, showcasing its lighting control systems in real room settings for specifiers to experience rather than just read about.",
+      "viTitle": "Rako khai trương showroom mới tại Clerkenwell",
+      "viSummary": "Rako Controls vừa mở showroom trình diễn tại Clerkenwell, London, giúp các nhà thiết kế trải nghiệm trực tiếp hệ thống điều khiển chiếu sáng của hãng trong không gian thực tế thay vì chỉ xem tài liệu.",
+      "topics": [
+        "controls",
+        "product"
+      ]
+    },
+    {
+      "title": "Recolight and the SLL to jointly run Circular Lighting Live from 2027",
+      "url": "https://www.a1lightingmagazine.com/show-news/recolight-and-the-sll-to-jointly-run-circular-lighting-live-from-2027",
+      "source": "A1 Lighting",
+      "published": "Thu, 26 Nov 2026 12:12:37 +0000",
+      "summary": "Recolight and the SLL will co-run Circular Lighting Live from 2027, merging two established industry platforms focused on lighting circularity, recycling and reuse, with the first joint edition to follow existing event cycles.",
+      "viTitle": "Recolight và SLL sẽ cùng tổ chức Circular Lighting Live từ năm 2027",
+      "viSummary": "Recolight và SLL (Society of Light and Lighting) sẽ hợp tác tổ chức chung sự kiện Circular Lighting Live kể từ 2027, gộp hai nền tảng ngành về tái chế, tái sử dụng và kinh tế tuần hoàn trong lighting thành một sự kiện duy nhất.",
+      "topics": [
+        "sustainability",
+        "awards"
+      ]
+    },
+    {
+      "title": "What Cognitive Cities Mean for Smart Streetlights",
+      "url": "https://www.lightnowblog.com/2026/11/what-cognitive-cities-mean-for-smart-streetlights",
+      "source": "LightNOW",
+      "published": "Thu, 26 Nov 2026 06:44:15 +0000",
+      "summary": "Smart street lighting is evolving toward 'cognitive cities' where networks shift from simply connecting luminaires to connecting decision-making systems, with implications for how controls infrastructure is specified and integrated.",
+      "viTitle": "Thành phố nhận thức và tương lai của đèn đường thông minh",
+      "viSummary": "Chiếu sáng đường phố thông minh đang chuyển hướng sang mô hình 'thành phố nhận thức', nơi mạng lưới không chỉ kết nối bộ đèn mà còn kết nối các hệ thống ra quyết định, ảnh hưởng đến cách hạ tầng điều khiển được thiết kế và tích hợp.",
+      "topics": [
+        "controls",
+        "practice"
+      ]
+    }
+  ],
+  "termOfDay": "tunable-white",
+  "projectOfDay": "inverse-square-and-beams"
+}
