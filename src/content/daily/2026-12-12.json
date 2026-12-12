@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:39:06.424Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Thorn Lighting scores another Highland football success",
+      "url": "https://www.a1lightingmagazine.com/latest-news/thorn-lighting-scores-another-highland-football-success",
+      "source": "A1 Lighting",
+      "published": "Fri, 11 Dec 2026 10:05:27 +0000",
+      "summary": "Thorn Lighting upgraded Ross County FC's pitch to 800 lux using the Altis G5 LED floodlight, cutting both fixture count and installed wattage compared with the previous system, following a similar installation at Invergordon FC.",
+      "viTitle": "Thorn Lighting tiếp tục ghi điểm với dự án chiếu sáng sân bóng ở Highland",
+      "viSummary": "Thorn Lighting nâng cấp hệ thống đèn pha sân Ross County FC lên 800 lux bằng đèn LED Altis G5, giảm số lượng bộ đèn và công suất lắp đặt so với hệ thống cũ, sau thành công tương tự tại Invergordon FC.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "Rako opens new Clerkenwell showroom",
+      "url": "https://www.a1lightingmagazine.com/company-news/rako-opens-new-clerkenwell-showroom",
+      "source": "A1 Lighting",
+      "published": "Fri, 04 Dec 2026 13:13:43 +0000",
+      "summary": "British lighting control manufacturer Rako Controls has opened a new showroom in Clerkenwell, London, intended to demonstrate its connected lighting and control systems to specifiers in person.",
+      "viTitle": "Rako khai trương showroom mới tại Clerkenwell",
+      "viSummary": "Hãng điều khiển chiếu sáng Rako Controls (Anh) vừa mở showroom mới tại Clerkenwell, London, để giới thiệu trực tiếp hệ thống controls và chiếu sáng kết nối cho giới thiết kế.",
+      "topics": [
+        "controls",
+        "product"
+      ]
+    },
+    {
+      "title": "Equation Lighting marks 40 years of independent architectural lighting design consultancy",
+      "url": "https://www.a1lightingmagazine.com/company-news/equation-lighting-marks-40-years",
+      "source": "A1 Lighting",
+      "published": "Fri, 04 Dec 2026 13:10:15 +0000",
+      "summary": "Equation Lighting, founded in 1986, marks 40 years as an independent architectural lighting consultancy, reflecting on its project history and the next generation of designers in the practice.",
+      "viTitle": "Equation Lighting kỷ niệm 40 năm hoạt động tư vấn thiết kế chiếu sáng kiến trúc độc lập",
+      "viSummary": "Thành lập năm 1986, Equation Lighting đánh dấu 40 năm làm tư vấn chiếu sáng kiến trúc độc lập, nhìn lại hành trình các dự án và thế hệ nhà thiết kế kế cận.",
+      "topics": [
+        "practice"
+      ]
+    },
+    {
+      "title": "What Is The Proposed Daylight-Referenced Efficiency Metric?",
+      "url": "https://www.lightnowblog.com/2026/12/what-is-the-proposed-daylight-referenced-efficiency-metric",
+      "source": "LightNOW",
+      "published": "Thu, 03 Dec 2026 06:20:08 +0000",
+      "summary": "A new arXiv paper proposes Daylight-Referenced Efficiency (DRE), a metric quantifying how efficiently a light source reproduces daylight-like spectral radiation; it is not yet an adopted standard or metric in any code.",
+      "viTitle": "Chỉ số hiệu suất tham chiếu ánh sáng ngày (Daylight-Referenced Efficiency) được đề xuất là gì?",
+      "viSummary": "Một bài báo mới trên arXiv đề xuất chỉ số Daylight-Referenced Efficiency (DRE) để đo mức độ hiệu quả của nguồn sáng trong việc tái tạo phổ bức xạ giống ánh sáng ngày. Đây mới chỉ là đề xuất nghiên cứu, chưa được công nhận thành tiêu chuẩn chính thức.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "uniformity",
+  "projectOfDay": "luminaire-types"
+}
