@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:48:31.378Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "LMPG Founder François-Xavier Souvay Returns as Chief Executive Officer",
+      "url": "https://www.arc-magazine.com/lmpg-founder-francois-xavier-souvay-returns-as-chief-executive-officer",
+      "source": "arc",
+      "published": "Wed, 09 Dec 2026 15:21:42 +0000",
+      "summary": "North American specification-grade LED lighting group LMPG announces founder François-Xavier Souvay has returned as CEO, a leadership change with no technical or product detail disclosed.",
+      "viTitle": "Nhà sáng lập LMPG François-Xavier Souvay trở lại vị trí CEO",
+      "viSummary": "LMPG, tập đoàn đèn LED chuyên dụng tại Bắc Mỹ, thông báo nhà sáng lập François-Xavier Souvay quay lại ghế CEO; thông tin công bố chưa đề cập chi tiết kỹ thuật hay sản phẩm.",
+      "topics": [
+        "practice"
+      ]
+    },
+    {
+      "title": "Neil Parslow wins international lighting award for Foxholes",
+      "url": "https://www.a1lightingmagazine.com/awards/neil-parslow-wins-international-lighting-award-for-foxholes",
+      "source": "A1 Lighting",
+      "published": "Tue, 08 Dec 2026 13:49:57 +0000",
+      "summary": "Low-output landscape lighting highlights mature trees' bark texture and branch forms at a UK care home, earning a 2026 LIT Lighting Design Award in the Landscape category.",
+      "viTitle": "Neil Parslow giành giải thưởng chiếu sáng quốc tế cho dự án Foxholes",
+      "viSummary": "Hệ thống chiếu sáng cảnh quan công suất thấp làm nổi bật kết cấu vỏ cây và hình dáng cành của những cây cổ thụ tại một viện dưỡng lão ở Anh, giành giải LIT Lighting Design Award 2026 hạng mục Landscape.",
+      "topics": [
+        "awards",
+        "practice"
+      ]
+    },
+    {
+      "title": "Washington DC City Council Passes Fluorescent Lamp Ban",
+      "url": "https://www.lightnowblog.com/2026/12/washington-dc-city-council-passes-fluorescent-lamp-ban",
+      "source": "LightNOW",
+      "published": "Mon, 07 Dec 2026 06:58:43 +0000",
+      "summary": "Washington DC's city council passed the Shine Safely Act, phasing out sales of compact and linear fluorescent lamps in two stages, joining ten US states restricting mercury-containing lighting and pushing specifiers toward LED alternatives.",
+      "viTitle": "Hội đồng thành phố Washington DC thông qua lệnh cấm đèn huỳnh quang",
+      "viSummary": "Đạo luật Shine Safely của Washington DC loại bỏ dần việc bán đèn huỳnh quang compact và dạng ống theo hai giai đoạn, gia nhập mười bang Mỹ hạn chế đèn chứa thủy ngân, thúc đẩy chuyển sang LED khi chọn thiết bị.",
+      "topics": [
+        "standards",
+        "sustainability"
+      ]
+    },
+    {
+      "title": "Product Monday: ColorBox Spectral Analysis &#038; Design Tools",
+      "url": "https://www.lightnowblog.com/2026/11/product-monday-colorbox-spectral-analysis-design-tools",
+      "source": "LightNOW",
+      "published": "Mon, 30 Nov 2026 06:54:28 +0000",
+      "summary": "New macOS software for lighting specifiers and cinematographers unifies measurement instruments from multiple manufacturers into one workflow for spectral analysis, SSI, TLCI, TM-30 and flicker testing, plus fixture control automation.",
+      "viTitle": "Product Monday: Công cụ phân tích phổ và thiết kế ColorBox",
+      "viSummary": "Phần mềm ColorBox mới cho macOS dành cho nhà thiết kế chiếu sáng và quay phim, gộp thiết bị đo từ nhiều hãng vào một quy trình để phân tích phổ, đo SSI, TLCI, TM-30 và flicker, kèm điều khiển đèn tự động.",
+      "topics": [
+        "product",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "uplight-ratio",
+  "projectOfDay": "photometric-quantities"
+}
