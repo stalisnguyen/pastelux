@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T07:56:20.763Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Pensdown finds a smarter solution to York lighting replacement",
+      "url": "https://www.a1lightingmagazine.com/projects/pensdown-finds-a-smarter-solution-to-york-lighting-replacement",
+      "source": "A1 Lighting",
+      "published": "Tue, 15 Dec 2026 09:42:26 +0000",
+      "summary": "A York retrofit replaced nine failing Thorn architectural luminaires whose spare parts were discontinued, avoiding costly column replacement by using a direct-fit LED solution compatible with existing infrastructure.",
+      "viTitle": "Pensdown tìm giải pháp thông minh thay thế đèn chiếu sáng tại York",
+      "viSummary": "Dự án cải tạo tại York thay thế chín bộ đèn kiến trúc Thorn bị hỏng, không còn linh kiện thay thế, bằng giải pháp LED lắp vừa cột cũ, tránh phải thay cột mới tốn kém.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "BAAJA Is Law: What Faster Permitting Could Mean for Lighting",
+      "url": "https://www.lightnowblog.com/2026/12/baaja-is-law-what-faster-permitting-could-mean-for-lighting",
+      "source": "LightNOW",
+      "published": "Mon, 14 Dec 2026 06:36:01 +0000",
+      "summary": "A new US law (BAAJA) speeds up permitting tied to housing and energy projects; it does not mention lighting directly, but faster approvals could affect project timelines and specification cycles for the lighting industry.",
+      "viTitle": "Luật BAAJA có hiệu lực: Cấp phép nhanh hơn có ý nghĩa gì với ngành chiếu sáng",
+      "viSummary": "Luật BAAJA của Mỹ rút ngắn thời gian cấp phép cho các dự án nhà ở và năng lượng. Luật không đề cập trực tiếp đến chiếu sáng, nhưng tiến độ phê duyệt nhanh hơn có thể ảnh hưởng đến lịch trình dự án và chu kỳ đặc tả kỹ thuật của ngành.",
+      "topics": [
+        "practice",
+        "sustainability"
+      ]
+    },
+    {
+      "title": "Thorn Lighting scores another Highland football success",
+      "url": "https://www.a1lightingmagazine.com/latest-news/thorn-lighting-scores-another-highland-football-success",
+      "source": "A1 Lighting",
+      "published": "Fri, 11 Dec 2026 10:05:27 +0000",
+      "summary": "Thorn Lighting upgraded Ross County FC's floodlighting to 800 lux using the Altis G5 LED system, achieving higher output with fewer luminaires and lower installed wattage than the previous installation.",
+      "viTitle": "Thorn Lighting tiếp tục ghi điểm với dự án chiếu sáng sân bóng vùng Highland",
+      "viSummary": "Thorn Lighting nâng cấp hệ thống chiếu sáng sân Ross County FC lên 800 lux bằng đèn LED Altis G5, cho quang thông cao hơn nhưng dùng ít bộ đèn và công suất lắp đặt thấp hơn trước.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "What Is The Proposed Daylight-Referenced Efficiency Metric?",
+      "url": "https://www.lightnowblog.com/2026/12/what-is-the-proposed-daylight-referenced-efficiency-metric",
+      "source": "LightNOW",
+      "published": "Thu, 03 Dec 2026 06:20:08 +0000",
+      "summary": "A proposed metric called Daylight-Referenced Efficiency (DRE), described in an arXiv preprint by Peter Veto, aims to quantify how efficiently a light source replicates daylight spectral characteristics. It is not yet standardised or peer-reviewed, so specifiers should treat it as experimental.",
+      "viTitle": "Chỉ số hiệu suất tham chiếu ánh sáng ban ngày (Daylight-Referenced Efficiency) được đề xuất là gì?",
+      "viSummary": "Một bài báo trên arXiv của Peter Veto đề xuất chỉ số Daylight-Referenced Efficiency (DRE) để đánh giá mức độ hiệu quả của nguồn sáng khi tái tạo đặc tính quang phổ của ánh sáng ban ngày. Chỉ số này chưa được chuẩn hóa hay bình duyệt, nên vẫn mang tính thử nghiệm.",
+      "topics": [
+        "research",
+        "standards"
+      ]
+    }
+  ],
+  "termOfDay": "wall-washing",
+  "projectOfDay": "colour-quality"
+}
