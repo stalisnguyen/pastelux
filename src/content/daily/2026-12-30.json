@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T22:38:34.714Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "CIE and ISO Publish Updated Daylight Sky Standard",
+      "url": "https://www.lightnowblog.com/2026/12/cie-and-iso-publish-updated-daylight-sky-standard",
+      "source": "LightNOW",
+      "published": "Tue, 29 Dec 2026 06:12:30 +0000",
+      "summary": "ISO/CIE 15469:2026 updates the CIE Standard General Sky model, defining sky luminance distribution patterns used as inputs for daylight simulation software, affecting daylight factor and climate-based daylight modelling workflows.",
+      "viTitle": "CIE và ISO công bố tiêu chuẩn bầu trời ánh sáng ngày cập nhật",
+      "viSummary": "ISO/CIE 15469:2026 cập nhật mô hình CIE Standard General Sky, quy định cách phân bố độ chói bầu trời theo các điều kiện khác nhau. Đây là dữ liệu đầu vào cho các phần mềm mô phỏng ánh sáng ngày và tính toán daylight factor.",
+      "topics": [
+        "standards",
+        "research"
+      ]
+    },
+    {
+      "title": "Outdoor Dim Amber &#038; Red Light Hurt Color Perception",
+      "url": "https://www.lightnowblog.com/2026/12/outdoor-dim-amber-red-light-hurt-color-perception",
+      "source": "LightNOW",
+      "published": "Mon, 21 Dec 2026 06:41:15 +0000",
+      "summary": "A Penn State study in Results in Engineering found narrowband amber and red LED sources impair color perception far more than warm white at equivalent low outdoor light levels, a relevant trade-off when specifying dark-sky-friendly or wildlife-sensitive exterior lighting.",
+      "viTitle": "Ánh sáng hổ phách và đỏ cường độ thấp ngoài trời làm giảm khả năng nhận biết màu sắc",
+      "viSummary": "Nghiên cứu của Đại học Penn State đăng trên Results in Engineering cho thấy nguồn LED hổ phách và đỏ dải hẹp làm giảm khả năng nhận biết màu sắc rõ rệt hơn nhiều so với ánh sáng trắng ấm ở cùng mức độ rọi thấp ngoài trời. Đây là yếu tố cần cân nhắc khi chọn giải pháp chiếu sáng thân thiện bầu trời tối hoặc bảo vệ động vật hoang dã.",
+      "topics": [
+        "research",
+        "practice"
+      ]
+    },
+    {
+      "title": "The Royal Château de Blois illuminated with Anolis",
+      "url": "https://www.a1lightingmagazine.com/latest-news/the-royal-chateau-de-blois-illuminated-with-anolis",
+      "source": "A1 Lighting",
+      "published": "Thu, 17 Dec 2026 16:32:28 +0000",
+      "summary": "A new facade lighting scheme for the Château de Blois's Louis XII wing and ramparts uses 44 Anolis fixtures, including Calumma XS/S/M and Eminere 2/4 MC RGBA units, for colour-changing architectural illumination of the historic monument.",
+      "viTitle": "Lâu đài Hoàng gia Blois được chiếu sáng bằng đèn Anolis",
+      "viSummary": "Mặt dựng Louis XII và tường thành của lâu đài Blois được lắp đặt 44 bộ đèn Anolis, gồm dòng Calumma XS/S/M và Eminere 2/4 MC RGBA, phục vụ chiếu sáng kiến trúc đổi màu cho công trình di tích lịch sử.",
+      "topics": [
+        "facade",
+        "product"
+      ]
+    },
+    {
+      "title": "ZHA and formalighting bring climate-inspired installation to life at LiGHT 26",
+      "url": "https://www.a1lightingmagazine.com/show-news/zha-and-formalighting-bring-climate-inspired-installation-to-life-at-light-26",
+      "source": "A1 Lighting",
+      "published": "Wed, 16 Dec 2026 10:43:30 +0000",
+      "summary": "ZHA and formalighting presented a light-and-sound installation on climate change at LiGHT 26, part of [d]arc media's ongoing series of experimental light art commissions exploring architecture and natural forces.",
+      "viTitle": "ZHA và formalighting mang đến tác phẩm sắp đặt lấy cảm hứng từ khí hậu tại LiGHT 26",
+      "viSummary": "ZHA và formalighting giới thiệu tác phẩm sắp đặt ánh sáng kết hợp âm thanh về biến đổi khí hậu tại LiGHT 26, nằm trong chuỗi dự án nghệ thuật ánh sáng thử nghiệm do [d]arc media tổ chức.",
+      "topics": [
+        "practice",
+        "sustainability"
+      ]
+    }
+  ],
+  "termOfDay": "circadian-stimulus",
+  "projectOfDay": "design-stages"
+}
