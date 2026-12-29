@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T00:53:21.255Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Product Monday: MeshConnect Controls-Agnostic USB-C Platform",
+      "url": "https://www.lightnowblog.com/2026/12/product-monday-meshconnect-controls-agnostic-usb-c-platform",
+      "source": "LightNOW",
+      "published": "Mon, 28 Dec 2026 06:11:15 +0000",
+      "summary": "MeshConnect offers a USB-C based interface letting OEMs support multiple lighting control protocols on one fixture design, avoiding redesign per controls platform. Useful for specifiers wanting protocol flexibility without locking into a single control system at design stage.",
+      "viTitle": "Product Monday: Nền tảng USB-C MeshConnect không phụ thuộc hệ điều khiển",
+      "viSummary": "MeshConnect ra mắt nền tảng USB-C cho phép nhà sản xuất bộ đèn hỗ trợ nhiều giao thức điều khiển khác nhau chỉ với một thiết kế fixture duy nhất, không cần làm lại phần cứng cho từng hệ controls. Điều này giúp nhà thiết kế linh hoạt hơn khi chưa chốt hệ điều khiển ngay từ đầu dự án.",
+      "topics": [
+        "controls",
+        "product"
+      ]
+    },
+    {
+      "title": "Spring DST Change Had Little Effect on Circadian Markers",
+      "url": "https://www.lightnowblog.com/2026/12/spring-dst-change-had-little-effect-on-circadian-markers",
+      "source": "LightNOW",
+      "published": "Thu, 24 Dec 2026 06:52:53 +0000",
+      "summary": "A Mount Sinai Light and Health Research Center study of 20 adults found the March 2024 spring DST shift produced minimal change in sleep and circadian biomarkers, measured via calibrated light sensors, actigraphy and saliva samples.",
+      "viTitle": "Chuyển giờ mùa xuân (DST) hầu như không ảnh hưởng đến nhịp sinh học",
+      "viSummary": "Nghiên cứu của Light and Health Research Center (Mount Sinai) trên 20 người trưởng thành cho thấy việc đổi giờ mùa xuân tháng 3/2024 gần như không làm thay đổi các chỉ số giấc ngủ và nhịp sinh học, dựa trên dữ liệu cảm biến ánh sáng, actigraphy và mẫu nước bọt.",
+      "topics": [
+        "circadian",
+        "research"
+      ]
+    },
+    {
+      "title": "Studio Waldemeyer brings Snow Motion to Fortnum &#038; Mason for Christmas",
+      "url": "https://www.a1lightingmagazine.com/christmas/snow-motion-to-fortnum-mason-for-christmas",
+      "source": "A1 Lighting",
+      "published": "Tue, 22 Dec 2026 11:04:43 +0000",
+      "summary": "Studio Waldemeyer installed 40 illuminated kinetic snowflakes rotating around restored chandeliers on Fortnum & Mason's Double Helix Staircase, a seasonal decorative lighting installation running through early January.",
+      "viTitle": "Studio Waldemeyer mang 'Snow Motion' đến Fortnum & Mason dịp Giáng sinh",
+      "viSummary": "Studio Waldemeyer lắp đặt 40 bông tuyết phát sáng chuyển động quanh các đèn chùm vừa được phục chế tại cầu thang xoắn kép của Fortnum & Mason, một installation trang trí theo mùa kéo dài đến đầu tháng 1.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "Recolight and Society of Light and Lighting to co-organise Circular Lighting Live from 2027",
+      "url": "https://www.arc-magazine.com/recolight-and-society-of-light-and-lighting-to-co-organise-circular-lighting-live-from-2027",
+      "source": "arc",
+      "published": "Wed, 16 Dec 2026 16:28:55 +0000",
+      "summary": "Recolight, the UK's lighting WEEE compliance scheme, will partner with the Society of Light and Lighting to run the Circular Lighting Live event from 2027, focused on lighting circularity and recycling practice.",
+      "viTitle": "Recolight và SLL sẽ đồng tổ chức Circular Lighting Live từ năm 2027",
+      "viSummary": "Recolight, đơn vị quản lý tuân thủ WEEE cho ngành chiếu sáng tại Anh, hợp tác với Society of Light and Lighting (SLL) tổ chức sự kiện Circular Lighting Live từ 2027, tập trung vào kinh tế tuần hoàn và tái chế thiết bị chiếu sáng.",
+      "topics": [
+        "sustainability",
+        "practice"
+      ]
+    }
+  ],
+  "termOfDay": "cie-s-026",
+  "projectOfDay": "dark-sky-facade"
+}
