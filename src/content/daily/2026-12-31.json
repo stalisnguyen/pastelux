@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T22:42:18.066Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Beta-Calco White Paper Explains Unified Glare Rating",
+      "url": "https://www.lightnowblog.com/2026/12/beta-calco-white-paper-explains-unified-glare-rating",
+      "source": "LightNOW",
+      "published": "Wed, 30 Dec 2026 06:23:03 +0000",
+      "summary": "Beta-Calco's white paper explains UGR calculation and discomfort glare control, recommending UGR ≤19 for computer work areas, a benchmark aligned with common office lighting standards. The guide doubles as promotion for the company's own luminaires.",
+      "viTitle": "Beta-Calco ra sách trắng giải thích về UGR (Unified Glare Rating)",
+      "viSummary": "Sách trắng của Beta-Calco giải thích cách tính UGR và kiểm soát chói khó chịu, khuyến nghị UGR dưới 19 cho khu vực làm việc với máy tính, mức phổ biến trong tiêu chuẩn chiếu sáng văn phòng. Tài liệu cũng kết hợp quảng bá bộ đèn của hãng.",
+      "topics": [
+        "standards",
+        "optics"
+      ]
+    },
+    {
+      "title": "Product Monday: MeshConnect Controls-Agnostic USB-C Platform",
+      "url": "https://www.lightnowblog.com/2026/12/product-monday-meshconnect-controls-agnostic-usb-c-platform",
+      "source": "LightNOW",
+      "published": "Mon, 28 Dec 2026 06:11:15 +0000",
+      "summary": "MeshConnect has released a USB-C based hardware interface that lets luminaire makers support multiple control protocols on one fixture design, avoiding separate SKUs or redesigns for different controls platforms.",
+      "viTitle": "Product Monday: Nền tảng USB-C không phụ thuộc hệ điều khiển của MeshConnect",
+      "viSummary": "MeshConnect ra mắt giao diện phần cứng USB-C cho phép nhà sản xuất bộ đèn tích hợp nhiều giao thức điều khiển trên cùng một thiết kế, không cần làm riêng từng phiên bản cho mỗi nền tảng controls.",
+      "topics": [
+        "controls",
+        "product"
+      ]
+    },
+    {
+      "title": "Spring DST Change Had Little Effect on Circadian Markers",
+      "url": "https://www.lightnowblog.com/2026/12/spring-dst-change-had-little-effect-on-circadian-markers",
+      "source": "LightNOW",
+      "published": "Thu, 24 Dec 2026 06:52:53 +0000",
+      "summary": "A Mount Sinai Light and Health Research Center study of 20 adults found the March 2024 spring DST shift caused minimal disruption to sleep and circadian markers, based on calibrated light sensors, actigraphy and saliva sampling.",
+      "viTitle": "Chuyển sang giờ mùa hè (DST) mùa xuân ít ảnh hưởng đến các chỉ số nhịp sinh học",
+      "viSummary": "Nghiên cứu của Light and Health Research Center (Mount Sinai) trên 20 người trưởng thành cho thấy đợt chuyển DST tháng 3/2024 hầu như không làm xáo trộn giấc ngủ và nhịp sinh học, dựa trên dữ liệu cảm biến ánh sáng, actigraphy và mẫu nước bọt.",
+      "topics": [
+        "circadian",
+        "research"
+      ]
+    },
+    {
+      "title": "Thailand National Theatre chooses Robert Juliat for its LED lighting upgrade",
+      "url": "https://www.a1lightingmagazine.com/company-news/thailand-national-theatre-chooses-robert-juliat",
+      "source": "A1 Lighting",
+      "published": "Thu, 17 Dec 2026 16:45:41 +0000",
+      "summary": "Thailand National Theatre in Bangkok is replacing its stage lighting rig with LED fixtures from Robert Juliat as part of a renovation aimed at meeting international venue standards. The blurb gives no fixture models or performance data.",
+      "viTitle": "Thailand National Theatre chọn Robert Juliat cho dự án nâng cấp đèn LED",
+      "viSummary": "Thailand National Theatre ở Bangkok đang thay hệ thống đèn sân khấu bằng các bộ đèn LED của Robert Juliat, nằm trong kế hoạch cải tạo để đạt tiêu chuẩn quốc tế. Bài viết chưa nêu rõ model đèn hay thông số kỹ thuật cụ thể.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    }
+  ],
+  "termOfDay": "cri",
+  "projectOfDay": "glare-and-ugr"
+}
