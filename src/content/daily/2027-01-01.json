@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T22:32:35.805Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Swing-Arm Pendant That Moves After Installation, By Mirodemi",
+      "url": "https://www.lightnowblog.com/2026/12/swing-arm-pendant-that-moves-after-installation-by-mirodemi",
+      "source": "LightNOW",
+      "published": "Thu, 31 Dec 2026 06:31:29 +0000",
+      "summary": "Mirodemi's Campanara pendant uses a jointed swing arm to let installers reposition the shade after the ceiling junction box is fixed, separating electrical connection from shade placement for flexible decorative layouts.",
+      "viTitle": "Đèn thả tay xoay Campanara của Mirodemi: điều chỉnh vị trí sau khi lắp đặt",
+      "viSummary": "Mirodemi ra mắt đèn thả Campanara với cánh tay khớp nối cho phép thay đổi vị trí chao đèn sau khi lắp, trong khi hộp đấu nối trên trần vẫn cố định. Thiết kế tách biệt điểm đấu điện khỏi vị trí treo đèn.",
+      "topics": [
+        "product"
+      ]
+    },
+    {
+      "title": "CIE and ISO Publish Updated Daylight Sky Standard",
+      "url": "https://www.lightnowblog.com/2026/12/cie-and-iso-publish-updated-daylight-sky-standard",
+      "source": "LightNOW",
+      "published": "Tue, 29 Dec 2026 06:12:30 +0000",
+      "summary": "CIE and ISO have jointly released ISO/CIE 15469:2026, updating the standard general sky model that defines sky luminance distribution and underlies daylight simulation software used in facade and daylighting design.",
+      "viTitle": "CIE và ISO công bố tiêu chuẩn bầu trời ngày (daylight sky) cập nhật",
+      "viSummary": "CIE và ISO vừa ban hành ISO/CIE 15469:2026, cập nhật mô hình phân bố độ chói bầu trời - nền tảng cho các phần mềm mô phỏng ánh sáng tự nhiên dùng trong thiết kế mặt dựng và chiếu sáng ban ngày.",
+      "topics": [
+        "standards",
+        "facade"
+      ]
+    },
+    {
+      "title": "Studio Waldemeyer brings Snow Motion to Fortnum &#038; Mason for Christmas",
+      "url": "https://www.a1lightingmagazine.com/christmas/snow-motion-to-fortnum-mason-for-christmas",
+      "source": "A1 Lighting",
+      "published": "Tue, 22 Dec 2026 11:04:43 +0000",
+      "summary": "Studio Waldemeyer has installed forty illuminated snowflakes that rotate around three restored chandeliers on Fortnum & Mason's Double Helix Staircase, a seasonal kinetic lighting installation running through early January.",
+      "viTitle": "Studio Waldemeyer mang 'Snow Motion' đến Fortnum & Mason dịp Giáng sinh",
+      "viSummary": "Studio Waldemeyer lắp đặt 40 bông tuyết phát sáng quay quanh ba chùm đèn chandelier vừa được phục chế tại cầu thang xoắn kép của Fortnum & Mason, trưng bày đến đầu tháng Một.",
+      "topics": [
+        "product",
+        "practice"
+      ]
+    },
+    {
+      "title": "Outdoor Dim Amber &#038; Red Light Hurt Color Perception",
+      "url": "https://www.lightnowblog.com/2026/12/outdoor-dim-amber-red-light-hurt-color-perception",
+      "source": "LightNOW",
+      "published": "Mon, 21 Dec 2026 06:41:15 +0000",
+      "summary": "A Penn State study found dim amber and red LED outdoor lighting significantly degrades colour perception compared with warm white at equivalent light levels, raising questions for specifiers balancing ecological-friendly spectra against visual performance.",
+      "viTitle": "Ánh sáng hổ phách và đỏ cường độ thấp ngoài trời làm giảm khả năng nhận màu",
+      "viSummary": "Nghiên cứu của Penn State cho thấy ánh sáng LED hổ phách và đỏ cường độ thấp làm giảm rõ rệt khả năng nhận biết màu sắc so với ánh sáng trắng ấm ở cùng mức độ rọi, đặt ra bài toán cân bằng giữa phổ ánh sáng thân thiện sinh thái và hiệu quả thị giác khi chiếu sáng ngoài trời.",
+      "topics": [
+        "research",
+        "optics"
+      ]
+    }
+  ],
+  "termOfDay": "commissioning",
+  "projectOfDay": "inverse-square-and-beams"
+}
