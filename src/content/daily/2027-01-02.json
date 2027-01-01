@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:38:12.921Z",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Swing-Arm Pendant That Moves After Installation, By Mirodemi",
+      "url": "https://www.lightnowblog.com/2026/12/swing-arm-pendant-that-moves-after-installation-by-mirodemi",
+      "source": "LightNOW",
+      "published": "Thu, 31 Dec 2026 06:31:29 +0000",
+      "summary": "Mirodemi's Campanara Swing Arm Trumpet Pendant uses a jointed arm to let installers reposition the shade after mounting, while the ceiling junction box stays fixed, decoupling the electrical connection point from the final shade location.",
+      "viTitle": "Đèn thả tay gập có thể xoay chỉnh sau khi lắp đặt, từ Mirodemi",
+      "viSummary": "Đèn thả Campanara Swing Arm Trumpet của Mirodemi dùng cánh tay khớp nối cho phép chỉnh vị trí chao đèn sau khi lắp, trong khi hộp nối trên trần vẫn cố định, tách rời điểm đấu điện khỏi vị trí treo đèn.",
+      "topics": [
+        "product"
+      ]
+    },
+    {
+      "title": "Beta-Calco White Paper Explains Unified Glare Rating",
+      "url": "https://www.lightnowblog.com/2026/12/beta-calco-white-paper-explains-unified-glare-rating",
+      "source": "LightNOW",
+      "published": "Wed, 30 Dec 2026 06:23:03 +0000",
+      "summary": "Beta-Calco's white paper targets a UGR of 19 or below for computer work areas, reiterating standard discomfort-glare limits for indoor lighting while also promoting its own luminaire range.",
+      "viTitle": "Beta-Calco ra sách trắng giải thích về Unified Glare Rating",
+      "viSummary": "Sách trắng của Beta-Calco đặt mục tiêu UGR từ 19 trở xuống cho khu vực làm việc máy tính, nhắc lại giới hạn chói khó chịu theo tiêu chuẩn, đồng thời quảng bá dòng đèn của hãng.",
+      "topics": [
+        "standards",
+        "optics"
+      ]
+    },
+    {
+      "title": "Product Monday: MeshConnect Controls-Agnostic USB-C Platform",
+      "url": "https://www.lightnowblog.com/2026/12/product-monday-meshconnect-controls-agnostic-usb-c-platform",
+      "source": "LightNOW",
+      "published": "Mon, 28 Dec 2026 06:11:15 +0000",
+      "summary": "MeshConnect introduces a USB-C platform allowing luminaire makers to support multiple lighting control protocols on one fixture design, avoiding redesign for each controls platform.",
+      "viTitle": "Product Monday: Nền tảng USB-C của MeshConnect hỗ trợ đa giao thức điều khiển",
+      "viSummary": "MeshConnect giới thiệu nền tảng USB-C cho phép nhà sản xuất bộ đèn hỗ trợ nhiều giao thức điều khiển chiếu sáng trên cùng một thiết kế, không cần làm lại đèn cho từng hệ controls.",
+      "topics": [
+        "controls",
+        "product"
+      ]
+    },
+    {
+      "title": "Spring DST Change Had Little Effect on Circadian Markers",
+      "url": "https://www.lightnowblog.com/2026/12/spring-dst-change-had-little-effect-on-circadian-markers",
+      "source": "LightNOW",
+      "published": "Thu, 24 Dec 2026 06:52:53 +0000",
+      "summary": "A Mount Sinai study using calibrated light sensors, actigraphy and saliva sampling found the March 2024 daylight-saving transition had minimal impact on circadian markers in 20 healthy adults.",
+      "viTitle": "Chuyển giờ mùa xuân ít ảnh hưởng đến nhịp sinh học",
+      "viSummary": "Nghiên cứu của Mount Sinai dùng cảm biến ánh sáng hiệu chuẩn, actigraphy và mẫu nước bọt cho thấy việc chuyển sang giờ mùa hè tháng 3/2024 hầu như không ảnh hưởng đến các chỉ số nhịp sinh học ở 20 người khỏe mạnh.",
+      "topics": [
+        "circadian",
+        "research"
+      ]
+    }
+  ],
+  "termOfDay": "contrast-ratio",
+  "projectOfDay": "led-sources"
+}
